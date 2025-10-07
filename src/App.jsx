@@ -39,9 +39,9 @@ const NearbyPlaces = () => {
         const query = `
           [out:json];
           (
-            node[${type}](around:3000,${latitude},${longitude});
-            way[${type}](around:3000,${latitude},${longitude});
-            relation[${type}](around:3000,${latitude},${longitude});
+            node[${type}](around:7000,${latitude},${longitude});
+            way[${type}](around:7000,${latitude},${longitude});
+            relation[${type}](around:7000,${latitude},${longitude});
           );
           out center;
         `;
